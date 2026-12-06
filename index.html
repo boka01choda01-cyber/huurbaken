@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huurbaken — Sell your rented property, directly</title>
+  <meta name="description" content="Huurbaken buys rented homes and buildings directly from their owners. Free valuation, a fair offer within 48 hours, no estate-agent fees. Available in Dutch and English.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Huurbaken — home">
+        <img src="assets/logo.svg" alt="Huurbaken logo" width="340" height="96">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#how" data-i18n="nav.how">How it works</a>
+        <a href="#why" data-i18n="nav.why">Why Huurbaken</a>
+        <a href="#examples" data-i18n="nav.examples">Examples</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Choose language / Kies een taal">
+        <button type="button" data-lang="nl" aria-label="Nederlands">NL</button>
+        <button type="button" data-lang="en" class="active" aria-label="English">EN</button>
+      </div>
+      <a class="btn btn-small header-cta" href="#offer" data-i18n="nav.cta">Get my offer</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="hero.eyebrow">We buy rented homes &amp; buildings</span>
+          <h1 data-i18n="hero.title">Sell your rented property — <em>directly</em>, without the hassle.</h1>
+          <p class="lead" data-i18n="hero.sub">Huurbaken buys rented homes and buildings straight from their owners. No viewings, no estate-agent fees, no waiting months. Share your details and get a fair, no-obligation offer within 48 hours.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#offer" data-i18n="hero.cta1">Get my free offer</a>
+            <a class="btn btn-ghost" href="#how" data-i18n="hero.cta2">How it works</a>
+          </div>
+          <ul class="hero-trust">
+            <li data-i18n="hero.trust1">Free valuation</li>
+            <li data-i18n="hero.trust2">Offer within 48 hours</li>
+            <li data-i18n="hero.trust3">Tenants can stay</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=70" alt="Modern rented house bought by Huurbaken" width="1200" height="900">
+          <div class="hero-badge">
+            <strong data-i18n="hero.badgeValue">€485,000</strong>
+            <span data-i18n="hero.badgeText">Average offer for a rented family home — test data</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" aria-label="Huurbaken in numbers">
+      <div class="container stats-grid">
+        <div><strong data-i18n="stats.1v" data-target="48" data-suffix="h">48h</strong><span data-i18n="stats.1l">to your first offer</span></div>
+        <div><strong data-i18n="stats.2v" data-target="0" data-suffix="%">0%</strong><span data-i18n="stats.2l">estate-agent commission</span></div>
+        <div><strong data-i18n="stats.3v" data-target="100" data-suffix="%">100%</strong><span data-i18n="stats.3l">free &amp; no obligation</span></div>
+        <div><strong data-i18n="stats.4v" data-target="21" data-suffix=" days">21 days</strong><span data-i18n="stats.4l">from offer to payout, on average</span></div>
+      </div>
+    </section>
+
+    <!-- Benefits ticker -->
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>No estate-agent fees</span><span>Offer within 48 hours</span><span>Tenants can stay</span><span>Free valuation</span><span>Payout in about 21 days</span><span>We handle the paperwork</span><span>No estate-agent fees</span><span>Offer within 48 hours</span><span>Tenants can stay</span><span>Free valuation</span><span>Payout in about 21 days</span><span>We handle the paperwork</span></div></div>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <span class="eyebrow" data-i18n="how.eyebrow">Simple in three steps</span>
+        <h2 data-i18n="how.title">From your details to your money — in three steps</h2>
+        <p class="lead" data-i18n="how.lead">No listings, no open-house days, no chains. You stay in control at every step.</p>
+        <div class="steps-grid">
+          <article class="step">
+            <span class="step-num">1</span>
+            <h3 data-i18n="how.s1t">Share your details</h3>
+            <p data-i18n="how.s1d">Tell us about your property in about 2 minutes — address, type, rent and a few photos if you like.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">2</span>
+            <h3 data-i18n="how.s2t">Get a fair offer</h3>
+            <p data-i18n="how.s2d">We value your property and send you a personal, transparent offer within 48 hours — free and with no obligation.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">3</span>
+            <h3 data-i18n="how.s3t">Choose your date &amp; get paid</h3>
+            <p data-i18n="how.s3d">You pick the completion date that suits you. We handle the paperwork and transfer the money on time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Huurbaken -->
+    <section class="section why" id="why">
+      <div class="container">
+        <span class="eyebrow" data-i18n="why.eyebrow">Why owners choose us</span>
+        <h2 data-i18n="why.title">Selling a rented property is different. We built Huurbaken for exactly that.</h2>
+        <p class="lead" data-i18n="why.lead">A rented home is not an empty home. We buy it as it is — with tenants, contracts and all.</p>
+        <div class="why-grid">
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">🏠</div>
+            <h3 data-i18n="why.c1t">No viewings</h3>
+            <p data-i18n="why.c1d">No strangers walking through your tenants' home. We value the property from your details and documents.</p>
+          </article>
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3 data-i18n="why.c2t">Tenants can stay</h3>
+            <p data-i18n="why.c2d">Your tenants keep their home and their contract. Nothing changes for them — only the owner does.</p>
+          </article>
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">💶</div>
+            <h3 data-i18n="why.c3t">No hidden costs</h3>
+            <p data-i18n="why.c3d">No estate-agent commission, no marketing fees, no surprises. The offer you accept is the amount you receive.</p>
+          </article>
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">⚡</div>
+            <h3 data-i18n="why.c4t">Fast completion</h3>
+            <p data-i18n="why.c4d">From offer to payout in as little as 21 days — or on a date you choose, if you prefer to wait.</p>
+          </article>
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">📄</div>
+            <h3 data-i18n="why.c5t">We handle the paperwork</h3>
+            <p data-i18n="why.c5d">Contracts, notary appointments and tenant communication — our team takes care of it all for you.</p>
+          </article>
+          <article class="why-card">
+            <div class="icon" aria-hidden="true">🔍</div>
+            <h3 data-i18n="why.c6t">Fair, transparent offer</h3>
+            <p data-i18n="why.c6d">We show you how we valued your property, so you can see exactly what your offer is based on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead form -->
+    <section class="section form-section" id="offer">
+      <div class="container form-wrap">
+        <div>
+          <span class="eyebrow" data-i18n="form.eyebrow">Free &amp; no obligation</span>
+          <h2 data-i18n="form.title">Leave your details — we'll contact you with an offer</h2>
+          <p class="lead" data-i18n="form.lead">Fill in the form and our team will call or email you within one working day with the next steps. Your details are only used to value your property.</p>
+          <ul class="form-points">
+            <li data-i18n="form.p1">A personal offer within 48 hours</li>
+            <li data-i18n="form.p2">No cost, no obligation to accept</li>
+            <li data-i18n="form.p3">Your tenants are never disturbed</li>
+          </ul>
+        </div>
+        <form class="lead-form" id="leadForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="ownerName" data-i18n="form.fName">Full name *</label>
+              <input type="text" id="ownerName" name="ownerName" required autocomplete="name" data-i18n-ph="form.fNamePh" placeholder="e.g. Anna Müller">
+            </div>
+            <div class="field">
+              <label for="ownerPhone" data-i18n="form.fPhone">Phone *</label>
+              <input type="tel" id="ownerPhone" name="ownerPhone" required autocomplete="tel" data-i18n-ph="form.fPhonePh" placeholder="+49 …">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ownerEmail" data-i18n="form.fEmail">Email *</label>
+            <input type="email" id="ownerEmail" name="ownerEmail" required autocomplete="email" data-i18n-ph="form.fEmailPh" placeholder="you@example.de">
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="propAddress" data-i18n="form.fAddress">Property address *</label>
+              <input type="text" id="propAddress" name="propAddress" required autocomplete="street-address" data-i18n-ph="form.fAddressPh" placeholder="Street and house number">
+            </div>
+            <div class="field">
+              <label for="propCity" data-i18n="form.fCity">Postcode &amp; city *</label>
+              <input type="text" id="propCity" name="propCity" required autocomplete="postal-code" data-i18n-ph="form.fCityPh" placeholder="10115 Berlin">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="propType" data-i18n="form.fType">Property type *</label>
+              <select id="propType" name="propType" required>
+                <option value="" data-i18n="form.fTypeChoose">Choose…</option>
+                <option value="house" data-i18n="form.fTypeHouse">House</option>
+                <option value="apartment" data-i18n="form.fTypeApt">Apartment</option>
+                <option value="building" data-i18n="form.fTypeBuilding">Apartment building</option>
+                <option value="other" data-i18n="form.fTypeOther">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="propUnits" data-i18n="form.fUnits">Rented units</label>
+              <input type="number" id="propUnits" name="propUnits" min="1" max="200" data-i18n-ph="form.fUnitsPh" placeholder="e.g. 4">
+            </div>
+          </div>
+          <div class="field">
+            <label for="propRent" data-i18n="form.fRent">Monthly rental income (€)</label>
+            <input type="number" id="propRent" name="propRent" min="0" step="50" data-i18n-ph="form.fRentPh" placeholder="e.g. 2,400">
+            <p class="hint" data-i18n="form.fRentHint">Optional — it helps us value your property more accurately.</p>
+          </div>
+          <div class="field">
+            <label for="propMsg" data-i18n="form.fMsg">Anything we should know? (optional)</label>
+            <textarea id="propMsg" name="propMsg" rows="3" data-i18n-ph="form.fMsgPh" placeholder="e.g. The roof was renewed in 2021."></textarea>
+          </div>
+          <div class="field checkbox-field">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent" data-i18n="form.fConsent">I agree that Huurbaken may contact me about selling my property. *</label>
+          </div>
+          <button class="btn" type="submit" data-i18n="form.submit">Request my free offer</button>
+          <p class="form-note" data-i18n="form.note">Demo form — no data is sent anywhere.</p>
+          <div class="form-success" id="formSuccess" role="status">
+            <h3 data-i18n="form.okTitle">Thank you! Your request is in.</h3>
+            <p data-i18n="form.okText">We'll contact you within one working day with your personal offer. (Demo: nothing was sent.)</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Examples -->
+    <section class="section" id="examples">
+      <div class="container">
+        <span class="eyebrow" data-i18n="ex.eyebrow">Recently purchased</span>
+        <h2 data-i18n="ex.title">Properties we bought — owners, not listings</h2>
+        <p class="lead" data-i18n="ex.lead">A few examples of what a direct sale can look like. All examples are test data.</p>
+        <div class="examples-grid">
+          <article class="example-card">
+            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=70" alt="Apartment building in Berlin" width="900" height="563" loading="lazy">
+            <div class="example-body">
+              <h3 data-i18n="ex.1t">Apartment building · Berlin</h3>
+              <p data-i18n="ex.1d">8 rented units, sold with tenants in place. The owner wanted a clean exit before retirement.</p>
+              <span class="tag" data-i18n="ex.1tag">Purchased in 19 days</span>
+            </div>
+          </article>
+          <article class="example-card">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=900&q=70" alt="Detached house in Hamburg" width="900" height="563" loading="lazy">
+            <div class="example-body">
+              <h3 data-i18n="ex.2t">Detached house · Hamburg</h3>
+              <p data-i18n="ex.2d">A rented family home the owner had held for 12 years. No viewings, no renovation needed.</p>
+              <span class="tag" data-i18n="ex.2tag">Purchased in 24 days</span>
+            </div>
+          </article>
+          <article class="example-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=70" alt="Terraced house interior in Munich" width="900" height="563" loading="lazy">
+            <div class="example-body">
+              <h3 data-i18n="ex.3t">Terraced house · Munich</h3>
+              <p data-i18n="ex.3d">2 rented units in one house. The owner chose a completion date six months ahead.</p>
+              <span class="tag" data-i18n="ex.3tag">Purchased in 16 days</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <span class="eyebrow" data-i18n="faq.eyebrow">Good to know</span>
+        <h2 data-i18n="faq.title">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button" data-i18n="faq.q1">Do my tenants have to move out?</button>
+            <div class="faq-a" data-i18n="faq.a1">No. We buy the property with the tenants and their contracts in place. Tenants keep their home, their rent and their rights — the only thing that changes is the owner.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" data-i18n="faq.q2">What does it cost me?</button>
+            <div class="faq-a" data-i18n="faq.a2">Nothing. The valuation and the offer are free, and there is no estate-agent commission. If you accept our offer, you receive exactly that amount (minus only the usual notary and tax costs, which we explain up front).</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" data-i18n="faq.q3">How quickly can I get paid?</button>
+            <div class="faq-a" data-i18n="faq.a3">Once you accept the offer, completion usually takes around 21 days. If you need more time — for example to arrange your next step — you choose the date and we work around it.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" data-i18n="faq.q4">Do you buy properties all over Germany?</button>
+            <div class="faq-a" data-i18n="faq.a4">Yes — we buy rented homes and buildings throughout Germany, from city apartments to rural houses. Share your address and we will tell you within 48 hours whether we can make you an offer.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" data-i18n="faq.q5">What if my property needs renovation?</button>
+            <div class="faq-a" data-i18n="faq.a5">That is no problem. We buy properties in any condition and take the renovation on ourselves. You never have to repair, paint or clear anything before selling.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Huurbaken</h3>
+          <p data-i18n="foot.about">We buy rented homes and buildings directly from their owners — fairly, quickly and without hassle.</p>
+        </div>
+        <div>
+          <h3 data-i18n="foot.contact">Contact</h3>
+          <p><a href="mailto:hello@huurbaken.de">hello@huurbaken.de</a><br>
+          <span data-i18n="foot.phone">+49 30 000 0000 (test number)</span><br>
+          <span data-i18n="foot.address">Musterstraße 12, 10115 Berlin, Germany</span></p>
+        </div>
+        <div>
+          <h3 data-i18n="foot.links">Quick links</h3>
+          <p><a href="#how" data-i18n="nav.how">How it works</a><br>
+          <a href="#why" data-i18n="nav.why">Why Huurbaken</a><br>
+          <a href="#offer" data-i18n="nav.cta">Get my offer</a></p>
+        </div>
+      </div>
+      <p class="footer-note" data-i18n="foot.note">Huurbaken is a fictional company created for the Marstark 24-Hour Build Challenge. All people, prices, addresses and examples on this site are test data.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
